@@ -24,6 +24,13 @@ The project began as a working Python-based local application and has evolved in
 4. Organize outputs into reusable Markdown notes and knowledge cards.
 5. Review the results and verify claims against the original source.
 
+## Current application workflow
+
+- **Collection dashboard:** Register individual YouTube videos, playlists or channels, choose a topic category, and search previously collected transcripts by keyword.
+- **Processing monitor:** Inspect queued and completed collection jobs, including duplicate detection and review-needed items.
+- **Recommended watching:** Prioritize videos worth watching using interest keywords, recency and duration signals; mark videos as watched or not relevant.
+- **Local second brain:** Configure transcript language preferences and batch collection limits, with local Markdown note storage for Obsidian-compatible workflows.
+
 ## What I want to build with Grok
 
 I have primarily used GPT-based tools for development so far. I would like to evaluate Grok Build and the Grok API on a real, ongoing project rather than a one-off demo.
